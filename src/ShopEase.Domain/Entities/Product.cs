@@ -21,9 +21,6 @@ namespace ShopEase.Domain.Entities
 
         public int Stock { get; set; }
 
-
-
-
         public string? ImageUrl { get; set; }
 
         [ForeignKey("Category")]

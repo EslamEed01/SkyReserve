@@ -70,7 +70,7 @@ public class QueryTimingInterceptor : DbCommandInterceptor
 
         var executionTime = eventData.Duration.TotalMilliseconds;
 
-        var message = $"⚡ Query completed in {executionTime:F2} ms";
+        var message = $"Query completed in {executionTime:F2} ms";
 
         var performanceLevel = executionTime switch
         {
@@ -101,7 +101,6 @@ public class QueryTimingInterceptor : DbCommandInterceptor
             Console.WriteLine(message);
         }
 
-        // Clean up the parameter
         if (stopwatchParam != null)
         {
             command.Parameters.Remove(stopwatchParam);

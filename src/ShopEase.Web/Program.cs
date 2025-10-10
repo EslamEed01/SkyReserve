@@ -55,7 +55,7 @@ namespace ShopEase.Web
             });
             #endregion
 
-            #region
+            #region swagger
 
             builder.Services.AddSwaggerGen(c =>
             {

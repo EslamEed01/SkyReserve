@@ -114,7 +114,6 @@ namespace ShopEase.Application.Services
 
         private async Task ClearCategoryListCaches()
         {
-            // Clear common pagination caches (first 10 pages, page sizes 10-50)
             for (int page = 1; page <= 10; page++)
             {
                 for (int pageSize = 10; pageSize <= 50; pageSize += 10)
